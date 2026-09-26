@@ -536,3 +536,23 @@ Linux LVM (Logical Volume Manager)
 - Understood how LVM provides flexible disk management.
 - Learned the relationship between Physical Volumes, Volume Groups, and Logical Volumes.
 - Practiced extending storage without recreating partitions.
+## 26 September 2026
+
+### AWS Support & Account Recovery Lab
+
+#### Scenario
+
+- Lost/unavailable root MFA/passkey
+
+#### Practical Work
+
+- Tried alternative MFA recovery
+- Navigated AWS Support Center
+- Created a support case without root login
+- Provided account verification/contact details
+- Await AWS Support response
+
+#### Key Learning
+
+- Understand the AWS Support account-recovery workflow
+- Understand secure communication with AWS Support
