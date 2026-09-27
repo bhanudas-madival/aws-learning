@@ -556,3 +556,33 @@ Linux LVM (Logical Volume Manager)
 
 - Understand the AWS Support account-recovery workflow
 - Understand secure communication with AWS Support
+## 27 September 2026
+
+### EC2 Remote Administration Lab
+
+#### EC2 Setup
+- Launched an Amazon Linux 2023 EC2 instance
+- Used a `t3.micro` instance
+- Created and used an ED25519 key pair
+- Enabled public IPv4 connectivity
+- Configured a security group for SSH access
+
+#### SSH Practical
+- Located the EC2 private key from Windows Downloads using WSL
+- Copied the key to `~/.ssh`
+- Set secure permissions using `chmod 400`
+- Connected to the EC2 instance using SSH
+- Troubleshot SSH connectivity by checking the public IP and security-group rule
+
+#### Key Learning
+- EC2 SSH connection workflow
+- SSH key-based authentication
+- Security-group control of SSH access
+- Difference between local WSL environment and remote EC2 environment
+- Importance of terminating unused EC2 instances to avoid unnecessary charges
+
+#### Practical Status
+- SSH connection: Completed
+- SCP upload/download: Not completed
+- rsync synchronization: Not completed
+- EC2 instance: Terminated after the practical
