@@ -586,3 +586,26 @@ Linux LVM (Logical Volume Manager)
 - SCP upload/download: Not completed
 - rsync synchronization: Not completed
 - EC2 instance: Terminated after the practical
+## 28 September 2026
+
+### EC2 Remote Administration Lab
+
+#### SSH
+- Connected to an Amazon Linux 2023 EC2 instance using SSH
+- Used an EC2 private key for authentication
+- Secured the private key with `chmod 400`
+
+#### File Transfer
+- Uploaded a file from local WSL to EC2 using `scp`
+- Downloaded a file from EC2 to local WSL using `scp`
+
+#### Directory Synchronization
+- Synchronized directories between local WSL and EC2 using `rsync`
+- Used `rsync -avn` for a dry run before synchronization
+- Used SSH key authentication with `rsync`
+
+### Practical Status
+- SSH connection: Completed
+- SCP upload: Completed
+- SCP download: Completed
+- rsync synchronization: Completed
