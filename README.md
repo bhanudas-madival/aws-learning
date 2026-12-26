@@ -609,3 +609,28 @@ Linux LVM (Logical Volume Manager)
 - SCP upload: Completed
 - SCP download: Completed
 - rsync synchronization: Completed
+## AWS IAM — Users, Groups and Permissions
+
+### Concepts Covered
+- AWS Global and Regional services.
+- IAM users, groups and policies.
+- Root user vs IAM administrator.
+- Principle of least privilege.
+- Direct and inherited permissions.
+- AWS account aliases and resource tagging.
+
+### Hands-on Lab
+- Created an IAM user with console access.
+- Created an administrative IAM group.
+- Attached the AWS-managed AdministratorAccess policy.
+- Verified group-based permission inheritance.
+- Configured an AWS account alias.
+- Tested simultaneous console sign-in using separate browser sessions.
+- Verified direct and group-based policy attachments.
+
+### Security Best Practices
+- Avoid using the root account for routine administration.
+- Manage IAM user permissions through groups.
+- Follow the principle of least privilege.
+- Enable MFA for privileged identities.
+- Prefer temporary credentials over long-term access keys.
