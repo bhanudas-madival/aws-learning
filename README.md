@@ -634,3 +634,92 @@ Linux LVM (Logical Volume Manager)
 - Follow the principle of least privilege.
 - Enable MFA for privileged identities.
 - Prefer temporary credentials over long-term access keys.
+## 2027-01-01 — AWS IAM: Identity Management and Security
+
+### Identity and Access Management
+
+- Understood IAM users, groups, roles and policies.
+- Implemented group-based access management.
+- Configured IAM users and administrator groups.
+- Assigned managed policies to users and groups.
+- Verified group-based permission inheritance.
+- Configured an AWS account alias.
+- Verified IAM user console access.
+- Explored IAM resource tagging.
+- Applied the principle of least privilege.
+
+### IAM Policy Management
+
+- Explored AWS-managed, customer-managed and inline policies.
+- Studied IAM JSON policy structure and permission evaluation.
+- Practiced policy creation using JSON and the visual editor.
+- Understood direct and group-based policy attachments.
+- Explored administrator and read-only permissions.
+- Understood implicit deny and explicit deny.
+- Reviewed AccessDenied troubleshooting scenarios.
+
+Independent practical verification of policy management
+is pending.
+
+### AWS Console Session Management
+
+- Explored simultaneous console sign-in.
+- Understood switching between AWS identities and accounts.
+- Used separate browser sessions for authentication verification.
+
+### IAM Password Policy Implementation
+
+Audited the default password policy and implemented a custom
+account-level password policy based on simulated organizational
+security requirements.
+
+| Security Configuration | Implemented Setting |
+|---|---|
+| Minimum password length | 14 characters |
+| Uppercase letters | Required |
+| Lowercase letters | Required |
+| Numbers | Required |
+| Special characters | Required |
+| Password expiration | 90 days |
+| Password reuse prevention | Previous 5 passwords |
+| Self-service password change | Enabled |
+| Administrator reset | Not required after expiration |
+
+Successfully saved and verified the custom password policy.
+
+### Multi-Factor Authentication (MFA)
+
+Audited existing root user MFA configuration:
+
+- Virtual MFA authenticator application.
+- Android passkey.
+- Laptop passkey.
+
+Verified MFA-protected authentication:
+
+- Initiated a separate root user sign-in session.
+- Confirmed that AWS enforced additional authentication.
+- Successfully authenticated using a registered passkey.
+- Verified access to the AWS Management Console.
+
+Existing MFA devices were retained without unnecessary
+reconfiguration.
+
+### Security Best Practices
+
+- Apply least privilege when assigning permissions.
+- Prefer group-based permission management.
+- Restrict root user access to essential administrative tasks.
+- Use IAM administrator accounts for routine operations.
+- Protect sensitive identities with MFA.
+- Maintain alternative MFA methods to reduce account lockout risk.
+- Understand the distinction between authentication and authorization.
+- Remember that explicit deny overrides explicit allow.
+
+### Practical Outcomes
+
+- IAM user and group management verified.
+- Custom account password policy implemented and verified.
+- Root user MFA configuration audited.
+- Passkey-based authentication successfully verified.
+- No chargeable AWS resources provisioned during verified labs.
